@@ -74,6 +74,17 @@ export const SKILL_GROUPS = [
     ],
   },
   {
+    title: 'Web Basics',
+    subtitle: 'Foundational front-end markup, styling & scripting.',
+    color: '#7C3AED',
+    iconKey: 'web',
+    items: [
+      { name: 'HTML', note: 'Basics' },
+      { name: 'CSS', note: 'Basics' },
+      { name: 'JavaScript', note: 'Basics' },
+    ],
+  },
+  {
     title: 'Tools & Analytics',
     subtitle: 'Development workflow, business intelligence & collaboration.',
     color: '#2563EB',

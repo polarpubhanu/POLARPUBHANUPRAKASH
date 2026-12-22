@@ -29,7 +29,7 @@ export default function SkillsView() {
         {/* Technical Skills Groups */}
         <Grid container spacing={2.5}>
           {SKILL_GROUPS.map((group) => (
-            <Grid item xs={12} md={4} key={group.title}>
+            <Grid item xs={12} md={6} key={group.title}>
               <Paper
                 elevation={0}
                 sx={{
