@@ -102,42 +102,6 @@ export default function CoverView({ onEnter, mode, onToggleMode }) {
           animation: 'coverFadeIn 0.65s ease-out both',
         }}
       >
-        {/* Subtle availability status pill */}
-        <Stack
-          direction="row"
-          spacing={1}
-          alignItems="center"
-          sx={{
-            px: 1.8,
-            py: 0.7,
-            borderRadius: 99,
-            bgcolor: isLight ? 'rgba(255, 255, 255, 0.85)' : 'rgba(17, 24, 39, 0.75)',
-            border: '1px solid',
-            borderColor: 'divider',
-            backdropFilter: 'blur(8px)',
-            boxShadow: isLight
-              ? '0 2px 12px rgba(15, 23, 42, 0.05)'
-              : '0 2px 16px rgba(0, 0, 0, 0.35)',
-          }}
-        >
-          <Box
-            sx={{
-              width: 8,
-              height: 8,
-              borderRadius: '50%',
-              bgcolor: '#10B981',
-              flexShrink: 0,
-              animation: 'pulseDot 2s infinite',
-            }}
-          />
-          <Typography
-            variant="caption"
-            sx={{ fontWeight: 600, color: 'text.primary', letterSpacing: '0.02em', fontSize: '0.78rem' }}
-          >
-            {PROFILE.availability}
-          </Typography>
-        </Stack>
-
         {/* Clickable Photo + Name Area */}
         <Box
           component="button"
@@ -229,11 +193,11 @@ export default function CoverView({ onEnter, mode, onToggleMode }) {
               fontSize: { xs: '0.98rem', sm: '1.1rem' },
               color: 'text.secondary',
               fontWeight: 500,
-              maxWidth: 480,
+              maxWidth: 500,
               lineHeight: 1.5,
             }}
           >
-            B.Tech Computer Science Engineering &bull; Alliance University
+            B.Tech CSE &bull; Python, Machine Learning &amp; Data Analytics
           </Typography>
 
           <Stack

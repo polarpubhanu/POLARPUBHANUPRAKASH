@@ -112,35 +112,19 @@ export default function Navbar({
                   },
                 }}
               >
-                <Box sx={{ position: 'relative', flexShrink: 0 }}>
-                  <Avatar
-                    src={profileImg}
-                    alt={PROFILE.fullName}
-                    sx={{
-                      width: 38,
-                      height: 38,
-                      border: '2px solid',
-                      borderColor: 'primary.main',
-                      bgcolor: '#FFFFFF',
-                      '& img': { objectPosition: 'center top' },
-                    }}
-                  />
-                  <Box
-                    aria-hidden="true"
-                    sx={{
-                      position: 'absolute',
-                      right: 0,
-                      bottom: 0,
-                      width: 10,
-                      height: 10,
-                      borderRadius: '50%',
-                      bgcolor: '#10B981',
-                      border: '2px solid',
-                      borderColor: isLight ? '#FFFFFF' : '#0F172A',
-                      animation: 'pulseDot 2s infinite',
-                    }}
-                  />
-                </Box>
+                <Avatar
+                  src={profileImg}
+                  alt={PROFILE.fullName}
+                  sx={{
+                    width: 38,
+                    height: 38,
+                    border: '2px solid',
+                    borderColor: 'primary.main',
+                    bgcolor: '#FFFFFF',
+                    flexShrink: 0,
+                    '& img': { objectPosition: 'center top' },
+                  }}
+                />
                 <Box sx={{ minWidth: 0 }}>
                   <Typography
                     variant="subtitle2"
@@ -345,34 +329,7 @@ export default function Navbar({
             </IconButton>
           </Stack>
 
-          <Stack
-            direction="row"
-            spacing={1}
-            alignItems="center"
-            sx={{
-              mt: 2,
-              px: 1.4,
-              py: 0.65,
-              borderRadius: 2,
-              bgcolor: (t) => t.palette.custom.greenSoft,
-            }}
-          >
-            <Box
-              sx={{
-                width: 8,
-                height: 8,
-                borderRadius: '50%',
-                bgcolor: '#10B981',
-                flexShrink: 0,
-                animation: 'pulseDot 2s infinite',
-              }}
-            />
-            <Typography variant="caption" sx={{ fontWeight: 600, color: 'text.primary', fontSize: '0.73rem' }}>
-              {PROFILE.availability}
-            </Typography>
-          </Stack>
-
-          <Stack direction="row" spacing={0.5} alignItems="center" sx={{ mt: 1.2, color: 'text.secondary' }}>
+          <Stack direction="row" spacing={0.5} alignItems="center" sx={{ mt: 1.8, color: 'text.secondary' }}>
             <LocationOnRoundedIcon sx={{ fontSize: 15 }} />
             <Typography variant="caption" sx={{ fontWeight: 500 }}>
               {PROFILE.location}

@@ -61,7 +61,7 @@ export default function OverviewView({ onNavigate }) {
         />
         <Box sx={{ position: 'relative', zIndex: 1, maxWidth: 680 }}>
           <Chip
-            label="Portfolio Overview"
+            label="B.Tech CSE • Class of 2027"
             size="small"
             sx={{
               bgcolor: 'rgba(255,255,255,0.16)',

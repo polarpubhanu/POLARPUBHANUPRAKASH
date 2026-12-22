@@ -91,7 +91,7 @@ export default function ContactView() {
               Send a message
             </Typography>
             <Typography variant="body2" sx={{ color: 'text.secondary', mb: 3 }}>
-              Open to job opportunities and collaborations.
+              Reach out for internships, graduate roles, or technical collaborations.
             </Typography>
             <Box component="form" onSubmit={handleSubmit} noValidate>
               <Stack spacing={2.2}>

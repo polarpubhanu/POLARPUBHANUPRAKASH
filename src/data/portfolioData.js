@@ -19,28 +19,27 @@ export const PROFILE = {
   github: 'https://github.com/polarpubhanu',
   resumeUrl: '/resume.pdf',
   resumeFileName: 'Polarpu_Bhanu_Prakash_Resume.pdf',
-  availability: 'Open to Jobs',
-  heroHeadline: 'Building practical software & AI-driven solutions.',
+  heroHeadline: 'Software Engineering, Data Analytics & Applied AI.',
   heroSubtext:
-    'Computer Science Engineering student at Alliance University with hands-on experience in Python, problem-solving, data analytics, and machine learning fundamentals.',
+    'B.Tech Computer Science student (Class of 2027) at Alliance University focused on Python development, SQL, and practical machine learning—backed by two virtual internships and five verified cloud & AI certifications.',
   summary:
-    'Computer Science Engineering student at Alliance University with hands-on experience in Python programming, problem-solving, and software-focused academic projects. Familiar with C, SQL, data processing, and machine learning fundamentals. Interested in software development and eager to contribute to engineering projects while learning new technologies.',
+    'Computer Science Engineering undergraduate (2027) at Alliance University with hands-on project experience in Python, C, SQL, NLP, and data analytics. Completed two virtual internships spanning Responsible AI and core Python programming, and earned five industry credentials from Oracle, Microsoft, NPTEL, and DeepLearning.AI.',
   focusPillars: [
     {
       title: 'Software Engineering',
-      desc: 'Clean, logical code grounded in Python, C, OOP, and DSA fundamentals.',
+      desc: 'Structured, maintainable code grounded in Python, C, OOP, and DSA fundamentals.',
       color: '#0F766E',
       iconKey: 'code',
     },
     {
       title: 'AI & Machine Learning',
-      desc: 'Exploring NLP, RAG, Agentic AI, Responsible AI, and Scikit-learn models.',
+      desc: 'Applied NLP classification, Scikit-learn workflows, RAG, Agentic AI, and Responsible AI.',
       color: '#D97706',
       iconKey: 'ai',
     },
     {
       title: 'Data & Analytics',
-      desc: 'Structured querying with SQL, data wrangling in Pandas/NumPy, and Power BI visuals.',
+      desc: 'Relational querying with SQL, data preprocessing in Pandas & NumPy, and Power BI dashboards.',
       color: '#2563EB',
       iconKey: 'data',
     },
@@ -50,40 +49,40 @@ export const PROFILE = {
 export const SKILL_GROUPS = [
   {
     title: 'Languages & Core',
-    subtitle: 'Foundational programming, databases & problem-solving.',
+    subtitle: 'Foundational programming, relational databases & CS fundamentals.',
     color: '#0F766E',
     iconKey: 'core',
     items: [
       { name: 'Python', note: 'Primary language' },
       { name: 'C', note: 'Systems fundamentals' },
-      { name: 'SQL', note: 'Relational queries' },
+      { name: 'SQL', note: 'Relational querying' },
       { name: 'OOP', note: 'Object-oriented design' },
-      { name: 'DSA Fundamentals', note: 'Problem-solving' },
+      { name: 'DSA Fundamentals', note: 'Algorithmic problem-solving' },
     ],
   },
   {
     title: 'Data & Machine Learning',
-    subtitle: 'Numerical processing, analysis & predictive modeling.',
+    subtitle: 'Data preprocessing, text analysis & ML model workflows.',
     color: '#D97706',
     iconKey: 'ml',
     items: [
-      { name: 'NumPy', note: 'Array computing' },
-      { name: 'Pandas', note: 'Data wrangling' },
-      { name: 'Scikit-learn', note: 'ML workflows' },
-      { name: 'NLP Concepts', note: 'Text analysis' },
-      { name: 'RAG & Agentic AI', note: 'Explored via 1M1B' },
+      { name: 'NumPy', note: 'Numerical computing' },
+      { name: 'Pandas', note: 'Data wrangling & cleaning' },
+      { name: 'Scikit-learn', note: 'Model training & evaluation' },
+      { name: 'NLP Concepts', note: 'Text classification' },
+      { name: 'RAG & Agentic AI', note: 'Explored at 1M1B internship' },
     ],
   },
   {
     title: 'Tools & Analytics',
-    subtitle: 'Everyday development environment, BI & collaboration.',
+    subtitle: 'Development workflow, business intelligence & collaboration.',
     color: '#2563EB',
     iconKey: 'tools',
     items: [
-      { name: 'Power BI', note: 'Dashboards & visuals' },
-      { name: 'VS Code', note: 'Code editor' },
-      { name: 'GitHub', note: 'Version control' },
-      { name: 'Google Colab', note: 'ML notebooks' },
+      { name: 'Power BI', note: 'Interactive dashboards' },
+      { name: 'VS Code', note: 'Primary IDE' },
+      { name: 'GitHub', note: 'Version control & repos' },
+      { name: 'Google Colab', note: 'Cloud ML notebooks' },
     ],
   },
 ];
@@ -98,8 +97,8 @@ export const INTERNSHIPS = [
     location: 'Virtual',
     color: '#0F766E',
     points: [
-      'Explored Responsible AI, Agentic AI, and Retrieval-Augmented Generation (RAG) systems.',
-      'Studied applications of artificial intelligence aligned with the United Nations Sustainable Development Goals.',
+      'Studied Responsible AI, Agentic AI, and Retrieval-Augmented Generation (RAG) architectures for real-world sustainability use cases.',
+      'Evaluated how applied artificial intelligence solutions map to the United Nations Sustainable Development Goals (SDGs).',
     ],
   },
   {
@@ -109,8 +108,8 @@ export const INTERNSHIPS = [
     location: 'Virtual',
     color: '#D97706',
     points: [
-      'Completed Python programming assignments focused on programming fundamentals and logical problem-solving.',
-      'Practised core Python concepts and strengthened programming skills through practical exercises.',
+      'Delivered Python programming assignments emphasizing modular logic, clean syntax, and core language fundamentals.',
+      'Applied data structures and algorithmic thinking to solve structured coding exercises independently.',
     ],
   },
 ];
@@ -123,7 +122,7 @@ export const EDUCATION = [
     location: 'Bengaluru, Karnataka',
     color: '#0F766E',
     description:
-      'Studying core computer science, programming, data structures, databases, object-oriented design, data analytics, and machine learning fundamentals.',
+      'Coursework spans data structures & algorithms, object-oriented programming, relational databases (SQL), data analytics, and machine learning fundamentals.',
   },
   {
     period: 'Sep. 2021 – Mar. 2023',
@@ -132,7 +131,7 @@ export const EDUCATION = [
     location: 'Andhra Pradesh',
     color: '#2563EB',
     description:
-      'Built strong analytical, quantitative, and problem-solving foundations across mathematics, physics, and chemistry.',
+      'Developed strong quantitative reasoning and analytical problem-solving foundations across mathematics, physics, and chemistry.',
   },
 ];
 
@@ -192,14 +191,14 @@ export const PROJECTS = [
     id: 'food-rescue',
     title: 'Food Rescue',
     subtitle: 'Food Redistribution Web Platform',
-    category: 'Web Platform Concept',
+    category: 'Web Application',
     accent: '#0F766E',
     panelBg: 'linear-gradient(135deg, #0D3D38 0%, #0F766E 60%, #14B8A6 100%)',
     summary:
-      'A web platform concept connecting food donors, NGOs, and recipients to support timely food redistribution and reduce avoidable food waste.',
+      'A multi-role web platform built to streamline surplus food redistribution by connecting donors, NGOs, and recipients for timely pickup and reduced food waste.',
     highlights: [
-      'Developed a web platform concept connecting food donors, NGOs, and recipients to support timely food redistribution and reduce food waste.',
-      'Worked on application flows for donation tracking and location-based coordination.',
+      'Designed end-to-end user flows spanning three distinct stakeholder roles: food donors, NGOs, and recipients.',
+      'Structured donation tracking and location-based coordination workflows to support timely redistribution.',
     ],
     tags: ['Web Platform', 'Donation Tracking', 'Coordination Flows', 'Sustainability'],
     metrics: [
@@ -218,10 +217,10 @@ export const PROJECTS = [
     accent: '#D97706',
     panelBg: 'linear-gradient(135deg, #78350F 0%, #B45309 55%, #D97706 100%)',
     summary:
-      'An NLP-based project built to evaluate written text and classify it into simple, moderate, and advanced reasoning-complexity levels.',
+      'An NLP classification pipeline that evaluates written passages and categorizes reasoning depth into three tiers: simple, moderate, and advanced.',
     highlights: [
-      'Built an NLP-based project to classify text into simple, moderate, and advanced reasoning-complexity levels.',
-      'Applied text analysis and machine learning techniques to analyse and classify textual content.',
+      'Implemented text preprocessing and feature analysis in Python to evaluate reasoning complexity across written inputs.',
+      'Applied machine learning workflows with Scikit-learn to generate consistent three-level complexity predictions.',
     ],
     tags: ['Python', 'NLP', 'Machine Learning', 'Scikit-learn', 'Text Analysis'],
     metrics: [

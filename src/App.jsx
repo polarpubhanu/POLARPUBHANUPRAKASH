@@ -173,27 +173,11 @@ export default function App() {
                 justifyContent="space-between"
               >
                 <Stack spacing={0.5}>
-                  <Stack direction="row" spacing={1.5} alignItems="center" flexWrap="wrap" useFlexGap>
-                    <Stack direction="row" spacing={0.8} alignItems="center">
-                      <Box
-                        sx={{
-                          width: 7,
-                          height: 7,
-                          borderRadius: '50%',
-                          bgcolor: '#10B981',
-                          animation: 'pulseDot 2s infinite',
-                        }}
-                      />
-                      <Typography variant="caption" sx={{ fontWeight: 600, color: 'text.primary' }}>
-                        {PROFILE.availability}
-                      </Typography>
-                    </Stack>
-                    <Stack direction="row" spacing={0.4} alignItems="center" sx={{ color: 'text.secondary' }}>
-                      <LocationOnRoundedIcon sx={{ fontSize: 14 }} />
-                      <Typography variant="caption" sx={{ fontWeight: 500 }}>
-                        {PROFILE.location}
-                      </Typography>
-                    </Stack>
+                  <Stack direction="row" spacing={0.5} alignItems="center" sx={{ color: 'text.secondary' }}>
+                    <LocationOnRoundedIcon sx={{ fontSize: 14 }} />
+                    <Typography variant="caption" sx={{ fontWeight: 500 }}>
+                      {PROFILE.location}
+                    </Typography>
                   </Stack>
                   <Typography variant="caption" sx={{ color: 'text.secondary' }}>
                     &copy; {new Date().getFullYear()} {PROFILE.fullName} &bull; Built with React &amp; Material UI
