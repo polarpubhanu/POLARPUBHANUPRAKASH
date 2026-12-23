@@ -179,7 +179,7 @@ export default function OverviewView({ onNavigate }) {
         </Stack>
         <Grid container spacing={2.2}>
           {PROJECTS.map((project) => (
-            <Grid item xs={12} md={6} key={project.id}>
+            <Grid item xs={12} md={4} key={project.id}>
               <Box
                 sx={{
                   p: 2.4,

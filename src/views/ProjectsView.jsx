@@ -19,11 +19,13 @@ import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import CheckCircleRoundedIcon from '@mui/icons-material/CheckCircleRounded';
 import VolunteerActivismRoundedIcon from '@mui/icons-material/VolunteerActivismRounded';
 import PsychologyAltRoundedIcon from '@mui/icons-material/PsychologyAltRounded';
+import SpaRoundedIcon from '@mui/icons-material/SpaRounded';
 import { PROJECTS } from '../data/portfolioData';
 
 const ICONS = {
   food: VolunteerActivismRoundedIcon,
   nlp: PsychologyAltRoundedIcon,
+  cosmetics: SpaRoundedIcon,
 };
 
 export default function ProjectsView() {

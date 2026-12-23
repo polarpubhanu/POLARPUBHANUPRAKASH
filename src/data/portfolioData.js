@@ -243,11 +243,34 @@ export const PROJECTS = [
     liveUrl: 'https://analysecognitive.vercel.app/',
     iconKey: 'nlp',
   },
+  {
+    index: '03',
+    id: 'aurelle',
+    title: 'Aurelle',
+    subtitle: 'Cosmetics Brand Web Page',
+    category: 'Web Design & Front-End',
+    accent: '#9333EA',
+    panelBg: 'linear-gradient(135deg, #581C87 0%, #7E22CE 55%, #A855F7 100%)',
+    summary:
+      'A responsive cosmetics brand web page created to showcase beauty products with clean visual hierarchy, modern styling, and intuitive browsing across devices.',
+    highlights: [
+      'Designed and built a dedicated storefront-style web page featuring structured product presentation and cohesive brand aesthetics.',
+      'Focused on clean layout composition, readable typography, and responsive behavior for both desktop and mobile screens.',
+    ],
+    tags: ['HTML', 'CSS', 'JavaScript', 'Responsive Design', 'Web Design'],
+    metrics: [
+      { label: 'Focus', value: 'Brand Showcase' },
+      { label: 'Layout', value: 'Responsive Web' },
+    ],
+    githubUrl: 'https://github.com/polarpubhanu/aurelle',
+    liveUrl: 'https://aurelle-three-lilac.vercel.app/',
+    iconKey: 'cosmetics',
+  },
 ];
 
 export const STATS = [
   { value: '2', label: 'Internships' },
-  { value: '2', label: 'Projects' },
+  { value: '3', label: 'Projects' },
   { value: '5', label: 'Certifications' },
   { value: '2027', label: 'Graduating' },
 ];
