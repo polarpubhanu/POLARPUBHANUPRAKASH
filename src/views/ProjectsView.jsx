@@ -102,9 +102,21 @@ export default function ProjectsView() {
                   </Stack>
                 </Box>
 
-                <Stack direction="row" spacing={1.5} flexWrap="wrap" useFlexGap>
+                <Stack direction="row" spacing={1.2} flexWrap="wrap" useFlexGap>
+                  {project.liveUrl && (
+                    <Button
+                      variant="contained"
+                      component="a"
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      endIcon={<OpenInNewRoundedIcon sx={{ fontSize: '15px !important' }} />}
+                    >
+                      Live Demo
+                    </Button>
+                  )}
                   <Button
-                    variant="contained"
+                    variant={project.liveUrl ? 'outlined' : 'contained'}
                     component="a"
                     href={project.githubUrl}
                     target="_blank"
@@ -112,9 +124,9 @@ export default function ProjectsView() {
                     startIcon={<GitHubIcon fontSize="small" />}
                     endIcon={<OpenInNewRoundedIcon sx={{ fontSize: '15px !important' }} />}
                   >
-                    Open GitHub Repo
+                    GitHub
                   </Button>
-                  <Button variant="outlined" onClick={() => setSelected(project)}>
+                  <Button variant="text" onClick={() => setSelected(project)}>
                     Full Details
                   </Button>
                 </Stack>
@@ -157,13 +169,25 @@ export default function ProjectsView() {
               </Stack>
             </DialogContent>
             <DialogActions>
+              {selected.liveUrl && (
+                <Button
+                  component="a"
+                  href={selected.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  endIcon={<OpenInNewRoundedIcon fontSize="small" />}
+                  variant="contained"
+                >
+                  Live Demo
+                </Button>
+              )}
               <Button
                 component="a"
                 href={selected.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 startIcon={<GitHubIcon />}
-                variant="contained"
+                variant={selected.liveUrl ? 'outlined' : 'contained'}
               >
                 GitHub Repo
               </Button>

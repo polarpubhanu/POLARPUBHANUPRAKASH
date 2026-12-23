@@ -208,23 +208,38 @@ export default function OverviewView({ onNavigate }) {
                     {project.summary}
                   </Typography>
                 </Box>
-                <Stack direction="row" spacing={1} alignItems="center" justifyContent="space-between">
+                <Stack direction="row" spacing={1} alignItems="center" justifyContent="space-between" flexWrap="wrap" useFlexGap>
                   <Stack direction="row" spacing={0.8} flexWrap="wrap" useFlexGap>
                     {project.tags.slice(0, 2).map((t) => (
                       <Chip key={t} label={t} size="small" />
                     ))}
                   </Stack>
-                  <Button
-                    size="small"
-                    component="a"
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    startIcon={<GitHubIcon fontSize="small" />}
-                    endIcon={<OpenInNewRoundedIcon sx={{ fontSize: '14px !important' }} />}
-                  >
-                    Code
-                  </Button>
+                  <Stack direction="row" spacing={0.5} alignItems="center">
+                    {project.liveUrl && (
+                      <Button
+                        size="small"
+                        variant="contained"
+                        component="a"
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        endIcon={<OpenInNewRoundedIcon sx={{ fontSize: '14px !important' }} />}
+                      >
+                        Live
+                      </Button>
+                    )}
+                    <Button
+                      size="small"
+                      component="a"
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      startIcon={<GitHubIcon fontSize="small" />}
+                      endIcon={<OpenInNewRoundedIcon sx={{ fontSize: '14px !important' }} />}
+                    >
+                      Code
+                    </Button>
+                  </Stack>
                 </Stack>
               </Box>
             </Grid>

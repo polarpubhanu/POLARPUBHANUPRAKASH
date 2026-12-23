@@ -217,6 +217,7 @@ export const PROJECTS = [
       { label: 'Core Flow', value: 'Donation Tracking' },
     ],
     githubUrl: 'https://github.com/polarpubhanu/finalfoodrescue',
+    liveUrl: 'https://finalfoodrescue.vercel.app/',
     iconKey: 'food',
   },
   {
@@ -239,6 +240,7 @@ export const PROJECTS = [
       { label: 'Approach', value: 'Text ML' },
     ],
     githubUrl: 'https://github.com/polarpubhanu/analysecognitive',
+    liveUrl: 'https://analysecognitive.vercel.app/',
     iconKey: 'nlp',
   },
 ];
